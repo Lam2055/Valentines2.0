@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Surprise 💚</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9c9e4bb7e5.mp3?filename=romantic-piano-110624.mp3" type="audio/mpeg">
+</audio>
+<audio id="popSound">
+    <source src="https://cdn.pixabay.com/download/audio/2021/12/15/audio_6fe86e3b3e.mp3?filename=pop-1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>💚   Happy Valentine's Day Baby 💚</h1>
+    <p>Fill this form carefully… or the mini-game will roast you 😏</p>
+
+    <form id="valentineForm">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" placeholder="Your magnificent name" required>
+
+        <label for="emoji">Pick a love emoji:</label>
+        <input type="text" id="emoji" placeholder="💖" maxlength="2">
+
+        <label for="slider">How much do you adore me? 💚</label>
+        <input type="range" id="slider" min="0" max="100" value="50">
+
+        <label for="favoriteThing">Your favorite thing about “us”:</label>
+        <select id="favoriteThing">
+            <option value="smiles">Smiles 😁</option>
+            <option value="laughs">Laughs 😂</option>
+            <option value="memories">Memories 💭</option>
+            <option value="adventures">Adventures 🏝️</option>
+            <option value="oops">Oops… I don’t know 😅</option>
+        </select>
+
+        <button type="submit">Submit 💌</button>
+    </form>
+
+    <div class="loveMeterContainer">
+        <div id="loveMeter"></div>
+    </div>
+
+    <div id="result" class="result"></div>
+</div>
+
+<!-- Surprise Overlay -->
+<div id="surpriseScreen" class="surpriseScreen">
+    <div class="surpriseContent">
+        <h2>💖 You did it! 💖</h2>
+        <p>My heart is overflowing with love for you! 😍</p>
+        <p>Distance means nothing… because you’re my forever semi-truck 💚</p>
+
+        <!-- Poem -->
+        <div id="poem" class="poem"></div>
+
+        <button id="restartBtn">Play Again 💌</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

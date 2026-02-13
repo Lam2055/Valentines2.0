@@ -1,0 +1,60 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body {
+    background: linear-gradient(160deg, #1abc9c, #ff6b6b);
+    color: #fff;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.container {
+    background: rgba(0,0,0,0.5);
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    position: relative;
+}
+
+h1 { font-size: 2rem; margin-bottom: 15px; animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.05);} }
+
+p { margin-bottom: 20px; font-style: italic; }
+
+label { display: block; margin-top: 15px; font-weight: bold; text-align: left; }
+input, select { width: 100%; padding: 10px; margin-top: 5px; border-radius: 12px; border: none; outline: none; transition: all 0.3s ease; }
+input:focus, select:focus { transform: scale(1.05); box-shadow: 0 0 15px #ffe066; }
+input[type="range"]:hover { transform: scale(1.05); }
+
+button { margin-top: 20px; padding: 12px 25px; border: none; border-radius: 30px; background-color: #ff6b6b; color: white; font-size: 1rem; cursor: pointer; transition: 0.3s ease; }
+button:hover { background-color: #f06595; transform: scale(1.1) rotate(-2deg); box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+
+.result { margin-top: 20px; font-size: 1.1rem; font-weight: bold; min-height: 50px; }
+
+.heart, .confetti {
+    position: fixed;
+    bottom: -20px;
+    font-size: 20px;
+    animation: floatUp 6s linear forwards;
+    opacity: 0.8;
+}
+
+.confetti { font-size: 18px; animation-duration: 4s; }
+
+@keyframes floatUp { 0%{transform:translateY(0) scale(1); opacity:0.9;} 50%{transform:translateY(-50vh) scale(1.2);} 100%{transform:translateY(-110vh) scale(1.5); opacity:0;} }
+
+.loveMeterContainer { width: 100%; height: 15px; background: rgba(255,255,255,0.2); border-radius: 10px; margin-top: 20px; }
+#loveMeter { height: 100%; width: 0%; background: linear-gradient(to right, #10b981, #ff6b6b); border-radius: 10px; transition: width 0.3s ease; }
+
+.surpriseScreen { display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.9); z-index:50; justify-content: center; align-items: center; text-align: center; }
+.surpriseScreen.show { display: flex; }
+.surpriseContent { color: #fff; padding: 30px; border-radius: 20px; background: rgba(255,255,255,0.1); animation: popIn 0.5s ease; }
+@keyframes popIn { from {transform: scale(0.7); opacity:0;} to {transform: scale(1); opacity:1;} }
+
+.poem { margin-top: 20px; font-style: italic; font-size: 1.1rem; line-height: 1.5; white-space: pre-line; text-align: center; }
